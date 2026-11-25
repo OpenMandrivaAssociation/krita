@@ -10,8 +10,8 @@
 %bcond_without visiontools
 
 Name: krita
-Version: 6.0.4%{?git:~%{git}}
-Release: 4
+Version: 6.0.5%{?git:~%{git}}
+Release: 1
 %if 0%{?git:1}
 Source0: https://invent.kde.org/graphics/krita/-/archive/%{?git:master/krita-master}%{!?git:v%{version}/krita-v%{version}}.tar.bz2%{?git:#/%{name}-%{git}.tar.gz}
 %else
@@ -47,8 +47,6 @@ Patch9: krita-5.2.9-open-avif-through-qimageio.patch
 Patch12:	krita-6.0-fix-underlinking.patch
 # Qt 6.12 removed QTEST_DISABLE_KEYPAD_NAVIGATION with keypad navigation.
 Patch13:	krita-6.0.4-qt612-no-keypad-navigation.patch
-# Qt 6.12 uic rejects a widget class name with a leading space.
-Patch14:	krita-6.0.4-qt612-uic-class-name.patch
 
 Summary: Sketching and painting program
 URL: https://krita.org/
